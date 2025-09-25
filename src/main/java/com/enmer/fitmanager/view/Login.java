@@ -8,9 +8,9 @@ import com.enmer.fitmanager.model.User;
 import com.enmer.fitmanager.repository.UserRepository;
 import com.enmer.fitmanager.security.PasswordUtil;
 import com.enmer.fitmanager.view.admin.DashboardAdmin;
+import com.enmer.fitmanager.view.entrenador.DashboardEntrenador;
 import com.enmer.fitmanager.view.recepcionista.DashboardRecepcionista;
 import java.awt.Color;
-import java.awt.event.FocusEvent;
 import javax.swing.JOptionPane;
 
 /**
@@ -157,6 +157,10 @@ public class Login extends javax.swing.JFrame {
                 } else if(user.getRolName().equals("RECEPCIONISTA")){
                     DashboardRecepcionista dbR = new DashboardRecepcionista(user);
                     dbR.setVisible(true);
+                    this.dispose();
+                } else if(user.getRolName().equals("ENTRENADOR")){
+                    DashboardEntrenador dbE = new DashboardEntrenador(user);
+                    dbE.setVisible(true);
                     this.dispose();
                 }
             } else{

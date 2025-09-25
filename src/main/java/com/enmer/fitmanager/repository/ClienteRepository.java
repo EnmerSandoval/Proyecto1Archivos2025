@@ -68,7 +68,7 @@ public class ClienteRepository {
         return list;
     }
     
-    public List<Cliente> listAllByEntrenador() throws SQLException {
+    public List<Cliente> listAllByEntrenador(long idTrainer) throws SQLException {
         String sql = """
             SELECT c.id_cliente, c.cui, c.nombre, c.telefono, c.email,
                    c.fecha_registro, c.id_estado, c.id_plan, c.fecha_fin_plan AS fecha_fin,
@@ -85,16 +85,20 @@ public class ClienteRepository {
                 LIMIT 1
             ) ult ON true
             LEFT JOIN usuario u ON u.id_usuario = ult.id_trainer
+            WHERE ult.id_trainer = ?
             ORDER BY c.id_cliente
             """;
         List<Cliente> list = new ArrayList<>();
         try (Connection con = DBConnection.getConnection();
-             PreparedStatement ps = con.prepareStatement(sql);
-             ResultSet rs = ps.executeQuery()) {
-            while (rs.next()) list.add(mapCliente(rs));
+             PreparedStatement ps = con.prepareStatement(sql)) {
+            ps.setLong(1, idTrainer);
+            try (ResultSet rs = ps.executeQuery()) {
+                while (rs.next()) list.add(mapCliente(rs));
+            }
         }
         return list;
     }
+
     
     
     public long insert(Cliente c) throws SQLException {
