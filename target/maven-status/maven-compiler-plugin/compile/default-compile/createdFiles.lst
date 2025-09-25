@@ -4,6 +4,8 @@ com\enmer\fitmanager\view\recepcionista\GeneralClientes.class
 com\enmer\fitmanager\repository\UserRepository.class
 com\enmer\fitmanager\model\Cliente.class
 com\enmer\fitmanager\view\recepcionista\PagoMembresias$2.class
+com\enmer\fitmanager\view\Login$1.class
+com\enmer\fitmanager\FitManager.class
 com\enmer\fitmanager\repository\TrainerRepository.class
 com\enmer\fitmanager\view\entrenador\DashboardEntrenador$1.class
 com\enmer\fitmanager\repository\ClienteRepository.class
@@ -13,11 +15,13 @@ com\enmer\fitmanager\view\entrenador\GeneralClientesEntrenador$2.class
 com\enmer\fitmanager\model\Trainer.class
 com\enmer\fitmanager\view\recepcionista\PagoMembresias$3.class
 com\enmer\fitmanager\view\admin\Planes.class
+com\enmer\fitmanager\config\DBConnection.class
 com\enmer\fitmanager\view\entrenador\DashboardEntrenador$2.class
 com\enmer\fitmanager\view\admin\GeneralPlanes.class
 com\enmer\fitmanager\controller\AsistenciaController.class
 com\enmer\fitmanager\view\admin\Empleados.class
 com\enmer\fitmanager\view\recepcionista\DashboardRecepcionista$3.class
+com\enmer\fitmanager\model\Rol.class
 com\enmer\fitmanager\repository\PagoRepository.class
 com\enmer\fitmanager\model\MetodoPago.class
 com\enmer\fitmanager\view\admin\GeneralPlanes$1.class
@@ -32,6 +36,7 @@ com\enmer\fitmanager\model\Asistencia.class
 com\enmer\fitmanager\model\Agencia.class
 com\enmer\fitmanager\service\AsistenciaService.class
 com\enmer\fitmanager\view\admin\Planes$1.class
+com\enmer\fitmanager\view\Login.class
 com\enmer\fitmanager\view\admin\DashboardAdmin.class
 com\enmer\fitmanager\view\recepcionista\Asistencia$1.class
 com\enmer\fitmanager\view\recepcionista\Asistencia.class
@@ -41,12 +46,15 @@ com\enmer\fitmanager\repository\AsistenciaRepository$AsistenciaView.class
 com\enmer\fitmanager\view\admin\NuevoUsuario$1.class
 com\enmer\fitmanager\view\admin\Empleados$1.class
 com\enmer\fitmanager\view\recepcionista\Asistencia$2.class
+com\enmer\fitmanager\controller\DataSeeder.class
 com\enmer\fitmanager\repository\MembresiaRepository.class
 com\enmer\fitmanager\view\recepcionista\DashboardRecepcionista.class
 com\enmer\fitmanager\repository\AgenciaRepository.class
 com\enmer\fitmanager\view\recepcionista\GeneralClientes$2.class
 com\enmer\fitmanager\view\recepcionista\NuevoCliente.class
+com\enmer\fitmanager\model\User.class
 com\enmer\fitmanager\view\entrenador\DashboardEntrenador.class
+com\enmer\fitmanager\security\PasswordUtil.class
 com\enmer\fitmanager\view\Login$2.class
 com\enmer\fitmanager\model\Membresia.class
 com\enmer\fitmanager\view\recepcionista\PagoMembresias$1.class

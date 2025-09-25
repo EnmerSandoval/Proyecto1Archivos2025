@@ -4,6 +4,7 @@
 
 package com.enmer.fitmanager;
    
+import com.enmer.fitmanager.controller.DataSeeder;
 import com.enmer.fitmanager.view.Login;
 
     /**
