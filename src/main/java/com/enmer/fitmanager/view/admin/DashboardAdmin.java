@@ -96,7 +96,8 @@ public class DashboardAdmin extends javax.swing.JFrame {
 
     private void itemUsuariosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_itemUsuariosActionPerformed
         // TODO add your handling code here:
-      //  Empleados empleado = new Empleados(User user);
+        NuevoUsuario empleado = new NuevoUsuario();
+        empleado.setVisible(true);
     }//GEN-LAST:event_itemUsuariosActionPerformed
 
    
